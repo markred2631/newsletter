@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-label="Builder Companion logo">
+  <rect width="144" height="144" rx="32" fill="#9fe870"/>
+  <path d="M40 92V48h38c16.6 0 30 13.4 30 30v14H40Z" fill="#163300"/>
+  <circle cx="78" cy="70" r="14" fill="#ffffff"/>
+  <path d="M52 104h52" stroke="#163300" stroke-width="10" stroke-linecap="round"/>
+</svg>
